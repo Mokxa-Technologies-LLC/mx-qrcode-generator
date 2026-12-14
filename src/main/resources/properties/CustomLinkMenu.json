@@ -1,0 +1,147 @@
+[{
+    "title" : "@@customlink.menu.config@@",
+    "properties" : [{
+        "name" : "type",
+        "type" : "hidden"
+    },{
+        "name" : "id",
+        "label" : "Id",
+        "type" : "hidden"
+    },{
+        "name" : "customId",
+        "label" : "@@customlink.menu.customId@@",
+        "type" : "textfield",
+        "regex_validation" : "^[a-zA-Z0-9_]+$",
+        "validation_message" : "@@customlink.menu.invalidId@@"
+    },{
+        "name" : "label",
+        "label" : "@@customlink.menu.menuLabel@@",
+        "type" : "textfield",
+        "required" : "True",
+        "value" : "Link"
+    },{
+        "name" : "mode",
+        "label" : "@@customlink.menu.mode@@",
+        "type" : "radio",
+        "value" : "single",
+        "options" : [
+            { "value" : "single", "label" : "@@customlink.menu.mode.single@@" },
+            { "value" : "hub", "label" : "@@customlink.menu.mode.hub@@" }
+        ]
+    }]
+},{
+    "title" : "@@customlink.menu.single@@",
+    "properties" : [{
+        "name" : "url",
+        "label" : "@@customlink.url@@",
+        "description" : "@@customlink.menu.url.desc@@",
+        "type" : "textfield",
+        "required" : "True",
+        "control_field" : "mode",
+        "control_value" : "single"
+    },{
+        "name" : "parameters",
+        "label" : "@@customlink.parameters@@",
+        "description" : "@@customlink.parameters.desc@@",
+        "type" : "grid",
+        "columns" : [
+            { "key" : "name", "label" : "@@customlink.parameters.name@@" },
+            { "key" : "value", "label" : "@@customlink.parameters.value@@" }
+        ],
+        "control_field" : "mode",
+        "control_value" : "single"
+    },{
+        "name" : "skipEmptyParams",
+        "label" : "@@customlink.skipEmptyParams@@",
+        "type" : "checkbox",
+        "value" : "true",
+        "options" : [{ "value" : "true", "label" : "" }],
+        "control_field" : "mode",
+        "control_value" : "single"
+    },{
+        "name" : "target",
+        "label" : "@@customlink.target@@",
+        "type" : "selectbox",
+        "value" : "blank",
+        "options" : [
+            { "value" : "blank", "label" : "@@customlink.target.blank@@" },
+            { "value" : "self", "label" : "@@customlink.target.self@@" },
+            { "value" : "iframe", "label" : "@@customlink.target.iframe@@" }
+        ],
+        "control_field" : "mode",
+        "control_value" : "single"
+    },{
+        "name" : "iframeHeight",
+        "label" : "@@customlink.menu.iframeHeight@@",
+        "type" : "textfield",
+        "value" : "600",
+        "regex_validation" : "^[0-9]*$",
+        "control_field" : "target",
+        "control_value" : "iframe"
+    }]
+},{
+    "title" : "@@customlink.menu.hub@@",
+    "properties" : [{
+        "name" : "pageTitle",
+        "label" : "@@customlink.menu.pageTitle@@",
+        "type" : "textfield",
+        "control_field" : "mode",
+        "control_value" : "hub"
+    },{
+        "name" : "intro",
+        "label" : "@@customlink.menu.intro@@",
+        "type" : "textarea",
+        "rows" : "2",
+        "control_field" : "mode",
+        "control_value" : "hub"
+    },{
+        "name" : "links",
+        "label" : "@@customlink.menu.links@@",
+        "description" : "@@customlink.menu.links.desc@@",
+        "type" : "grid",
+        "columns" : [
+            { "key" : "label", "label" : "@@customlink.menu.links.label@@" },
+            { "key" : "url", "label" : "@@customlink.url@@" },
+            { "key" : "description", "label" : "@@customlink.menu.links.description@@" },
+            { "key" : "icon", "label" : "@@customlink.icon@@" },
+            { "key" : "target", "label" : "@@customlink.target@@", "options" : [
+                { "value" : "", "label" : "@@customlink.target.auto@@" },
+                { "value" : "self", "label" : "@@customlink.target.self@@" },
+                { "value" : "blank", "label" : "@@customlink.target.blank@@" }
+            ]}
+        ],
+        "control_field" : "mode",
+        "control_value" : "hub"
+    },{
+        "name" : "layout",
+        "label" : "@@customlink.menu.layout@@",
+        "type" : "selectbox",
+        "value" : "cards",
+        "options" : [
+            { "value" : "cards", "label" : "@@customlink.menu.layout.cards@@" },
+            { "value" : "list", "label" : "@@customlink.menu.layout.list@@" }
+        ],
+        "control_field" : "mode",
+        "control_value" : "hub"
+    },{
+        "name" : "columns",
+        "label" : "@@customlink.menu.columns@@",
+        "type" : "selectbox",
+        "value" : "3",
+        "options" : [
+            { "value" : "2", "label" : "2" },
+            { "value" : "3", "label" : "3" },
+            { "value" : "4", "label" : "4" }
+        ],
+        "control_field" : "layout",
+        "control_value" : "cards"
+    },{
+        "name" : "externalIcon",
+        "label" : "@@customlink.externalIcon@@",
+        "type" : "checkbox",
+        "value" : "true",
+        "options" : [{ "value" : "true", "label" : "" }],
+        "control_field" : "mode",
+        "control_value" : "hub"
+    }]
+}]

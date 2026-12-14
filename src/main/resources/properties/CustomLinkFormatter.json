@@ -1,0 +1,75 @@
+[{
+    "title" : "@@customlink.formatter.config@@",
+    "properties" : [{
+        "name" : "url",
+        "label" : "@@customlink.url@@",
+        "description" : "@@customlink.formatter.url.desc@@",
+        "type" : "textfield",
+        "required" : "True"
+    },{
+        "name" : "parameters",
+        "label" : "@@customlink.parameters@@",
+        "description" : "@@customlink.formatter.parameters.desc@@",
+        "type" : "grid",
+        "columns" : [
+            { "key" : "name", "label" : "@@customlink.parameters.name@@" },
+            { "key" : "value", "label" : "@@customlink.parameters.value@@" }
+        ]
+    },{
+        "name" : "skipEmptyParams",
+        "label" : "@@customlink.skipEmptyParams@@",
+        "type" : "checkbox",
+        "value" : "true",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "linkText",
+        "label" : "@@customlink.linkText@@",
+        "description" : "@@customlink.formatter.linkText.desc@@",
+        "type" : "textfield"
+    },{
+        "name" : "tooltip",
+        "label" : "@@customlink.tooltip@@",
+        "type" : "textfield"
+    },{
+        "name" : "hideWhenEmpty",
+        "label" : "@@customlink.formatter.hideWhenEmpty@@",
+        "type" : "checkbox",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "target",
+        "label" : "@@customlink.target@@",
+        "type" : "selectbox",
+        "value" : "self",
+        "options" : [
+            { "value" : "self", "label" : "@@customlink.target.self@@" },
+            { "value" : "blank", "label" : "@@customlink.target.blank@@" },
+            { "value" : "top", "label" : "@@customlink.target.top@@" }
+        ]
+    },{
+        "name" : "style",
+        "label" : "@@customlink.style@@",
+        "type" : "selectbox",
+        "value" : "link",
+        "options" : [
+            { "value" : "link", "label" : "@@customlink.style.link@@" },
+            { "value" : "button", "label" : "@@customlink.style.button@@" },
+            { "value" : "buttonSecondary", "label" : "@@customlink.style.buttonSecondary@@" },
+            { "value" : "buttonOutline", "label" : "@@customlink.style.buttonOutline@@" },
+            { "value" : "badge", "label" : "@@customlink.style.badge@@" }
+        ]
+    },{
+        "name" : "icon",
+        "label" : "@@customlink.icon@@",
+        "description" : "@@customlink.icon.desc@@",
+        "type" : "textfield"
+    },{
+        "name" : "externalIcon",
+        "label" : "@@customlink.externalIcon@@",
+        "type" : "checkbox",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "cssClass",
+        "label" : "@@customlink.cssClass@@",
+        "type" : "textfield"
+    }]
+}]

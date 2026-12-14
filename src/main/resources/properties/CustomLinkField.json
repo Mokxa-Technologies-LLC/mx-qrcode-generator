@@ -1,0 +1,116 @@
+[{
+    "title" : "@@customlink.field.config@@",
+    "properties" : [{
+        "name" : "id",
+        "label" : "@@form.textfield.id@@",
+        "type" : "autocomplete",
+        "required" : "True",
+        "regex_validation" : "^[a-zA-Z0-9_]+$",
+        "validation_message" : "@@form.textfield.invalidId@@",
+        "options_callback" : "FormBuilder.getAllFieldOptions"
+    },{
+        "name" : "label",
+        "label" : "@@form.textfield.label@@",
+        "type" : "textfield",
+        "value" : "Link"
+    },{
+        "name" : "hideLabel",
+        "label" : "@@customlink.field.hideLabel@@",
+        "type" : "checkbox",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "url",
+        "label" : "@@customlink.url@@",
+        "description" : "@@customlink.field.url.desc@@",
+        "type" : "textfield",
+        "required" : "True"
+    },{
+        "name" : "parameters",
+        "label" : "@@customlink.parameters@@",
+        "description" : "@@customlink.field.parameters.desc@@",
+        "type" : "grid",
+        "columns" : [
+            { "key" : "name", "label" : "@@customlink.parameters.name@@" },
+            { "key" : "value", "label" : "@@customlink.parameters.value@@" }
+        ]
+    },{
+        "name" : "skipEmptyParams",
+        "label" : "@@customlink.skipEmptyParams@@",
+        "type" : "checkbox",
+        "value" : "true",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "linkText",
+        "label" : "@@customlink.linkText@@",
+        "description" : "@@customlink.field.linkText.desc@@",
+        "type" : "textfield",
+        "value" : "Open link"
+    },{
+        "name" : "tooltip",
+        "label" : "@@customlink.tooltip@@",
+        "type" : "textfield"
+    },{
+        "name" : "description",
+        "label" : "@@customlink.field.helpText@@",
+        "type" : "textfield"
+    },{
+        "name" : "liveUpdate",
+        "label" : "@@customlink.field.liveUpdate@@",
+        "description" : "@@customlink.field.liveUpdate.desc@@",
+        "type" : "checkbox",
+        "value" : "true",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "storeUrl",
+        "label" : "@@customlink.field.storeUrl@@",
+        "description" : "@@customlink.field.storeUrl.desc@@",
+        "type" : "checkbox",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "hideWhenEmpty",
+        "label" : "@@customlink.field.hideWhenEmpty@@",
+        "type" : "checkbox",
+        "options" : [{ "value" : "true", "label" : "" }]
+    }]
+},{
+    "title" : "@@customlink.appearance@@",
+    "properties" : [{
+        "name" : "target",
+        "label" : "@@customlink.target@@",
+        "type" : "selectbox",
+        "value" : "blank",
+        "options" : [
+            { "value" : "blank", "label" : "@@customlink.target.blank@@" },
+            { "value" : "self", "label" : "@@customlink.target.self@@" },
+            { "value" : "top", "label" : "@@customlink.target.top@@" }
+        ]
+    },{
+        "name" : "style",
+        "label" : "@@customlink.style@@",
+        "type" : "selectbox",
+        "value" : "link",
+        "options" : [
+            { "value" : "link", "label" : "@@customlink.style.link@@" },
+            { "value" : "button", "label" : "@@customlink.style.button@@" },
+            { "value" : "buttonSecondary", "label" : "@@customlink.style.buttonSecondary@@" },
+            { "value" : "buttonOutline", "label" : "@@customlink.style.buttonOutline@@" },
+            { "value" : "badge", "label" : "@@customlink.style.badge@@" }
+        ]
+    },{
+        "name" : "icon",
+        "label" : "@@customlink.icon@@",
+        "description" : "@@customlink.icon.desc@@",
+        "type" : "textfield",
+        "value" : "fas fa-link"
+    },{
+        "name" : "externalIcon",
+        "label" : "@@customlink.externalIcon@@",
+        "type" : "checkbox",
+        "value" : "true",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "cssClass",
+        "label" : "@@customlink.cssClass@@",
+        "type" : "textfield"
+    }]
+}]
